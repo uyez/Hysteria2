@@ -32,7 +32,7 @@ FinalShell下载：<a href="https://kjfx.lanzoui.com/iqm6Uosbzha" target="_blank
 如果你不清楚下载哪个文件，请下载 “zz_v2rayN-With-Core-SelfContained.7z” 解压使用。
 
 - IOS/MAC 建议使用 sing-box 或 Shadowrocket<br>
-需要使用美区 AppleID 登录 App Store 下载，如果没有美区ID，可以点击免费申请一个 <a href="https://github.com/kjfx/AppleID" target="_blank">美区AppleID>></a>
+需要使用美区 AppleID 登录 App Store 下载，如果没有美区ID，可以点击免费申请一个 <a href="https://kjvm.github.io/AppleID" target="_blank">美区AppleID>></a>
 
 - 安卓手机 建议使用 sing-box<br>
 可以在 Google Play 商店下载，或者<a href="https://github.com/SagerNet/sing-box/releases/latest" target="_blank">官方下载>></a><br>
